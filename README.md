@@ -40,7 +40,7 @@ I enjoy learning new technologies, solving programming problems, and building pr
 
 ---
 
-## 🚀 My 2026–2027 Goals
+## 🚀 My Future Goals
 
 - Build practical software development projects.
 - Improve programming and problem-solving skills.
